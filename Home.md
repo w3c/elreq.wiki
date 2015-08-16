@@ -6,3 +6,5 @@ The language applicability of any assertion should always be stated and groundin
 * [Rules of Ethiopic Line Breaking](Rules-of-Ethiopic-Line-Breaking)
 * [Ethiopic Comma Usage](Ethiopic-Comma-Usage)
 * [Ethiopic Abbreviation Styles](Ethiopic-Abbreviation-Styles)
+* [Symbol Preference for Parenthetical Expressions](Symbol-Preference-for-Parenthetical-Expressions)
+* [Symbol Preference for Quotation](Symbol-Preference-for-Quotation)
