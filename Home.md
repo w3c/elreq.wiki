@@ -8,3 +8,4 @@ The language applicability of any assertion should always be stated and groundin
 * [Ethiopic Abbreviation Styles](Ethiopic-Abbreviation-Styles)
 * [Symbol Preference for Parenthetical Expressions](Symbol-Preference-for-Parenthetical-Expressions)
 * [Symbol Preference for Quotation](Symbol-Preference-for-Quotation)
+* [Ethiopic Stylization of non-Ethiopic Symbols](Ethiopic Stylization-of-non-Ethiopic-Symbols)
