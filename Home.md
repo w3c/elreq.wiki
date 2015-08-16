@@ -1,5 +1,5 @@
 # An Inventory of Layout Topics for Languages Utilizing Ethiopic Script
-This wiki attempts to capture topics relevant to the layout, formatting and typography of languages that employ Ethiopic script for its written form. The aim is to build an inventory of topics in the broadest sense (why?), not all of which will overlap with current standards definition activity of the W3C.
+This wiki attempts to capture topics relevant to the layout, formatting, and typography of languages that employ Ethiopic script in their written form. The aim is to build an inventory of topics in the broadest sense, as a knowledge dump "catch all" of related topics, rules and issues.  The wiki may then be utilized as a basis for a comprehensive _Ethiopic Layout &amp; Typography Guide_ as well as provide a knowledge base from which specifications data can be harvested to address standards definition at the W3C.
 
 The language applicability of any assertion should always be stated and grounding references given when known.
 
