@@ -10,3 +10,4 @@ The language applicability of any assertion should always be stated and groundin
 * [Symbol Preference for Quotation](Symbol-Preference-for-Quotation)
 * [Ethiopic Stylization of non-Ethiopic Symbols](Ethiopic Stylization-of-non-Ethiopic-Symbols)
 * [Space Separator Following Punctuation](Space-Separator-Following-Punctuation)
+* [Ordinal Notation](Ordinal-Notation)
