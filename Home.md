@@ -12,3 +12,4 @@ The language applicability of any assertion should always be stated and groundin
 * [Space Separator Following Punctuation](Space-Separator-Following-Punctuation)
 * [Ordinal Notation](Ordinal-Notation)
 * [End of List Boundary](End-of-List-Boundary)
+* [List Item Markers](List-Item-Markers)
