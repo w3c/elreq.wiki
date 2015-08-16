@@ -3,5 +3,6 @@ This wiki attempts to capture topics relevant to the layout, formatting and typo
 
 The language applicability of any assertion should always be stated and grounding references given when known.
 
-* [Ethiopic Comma Usage](Ethiopic-Comma-Usage)
 * [Rules of Ethiopic Line Breaking](Rules-of-Ethiopic-Line-Breaking)
+* [Ethiopic Comma Usage](Ethiopic-Comma-Usage)
+* [Ethiopic Abbreviation Styles](Ethiopic-Abbreviation-Styles)
