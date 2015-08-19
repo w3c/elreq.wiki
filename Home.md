@@ -3,6 +3,7 @@ This wiki attempts to capture topics relevant to the layout, formatting, and typ
 
 The language applicability of any assertion should always be stated and grounding references given when known.
 
+* [Overview of Writing Styles](Overview-of-Writing-Styles)
 * [Rules of Ethiopic Line Breaking](Rules-of-Ethiopic-Line-Breaking)
 * [Ethiopic Comma Usage](Ethiopic-Comma-Usage)
 * [Ethiopic Abbreviation Styles](Ethiopic-Abbreviation-Styles)
