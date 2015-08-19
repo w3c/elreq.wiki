@@ -3,9 +3,9 @@ This wiki attempts to capture topics relevant to the layout, formatting, and typ
 
 The language applicability of any assertion should always be stated and grounding references given when known.
 
-* [Overview of Layout Styles](Overview-of-Writing-Styles)
- * [Modern](Overview-of-Writing-Styles#Modern)
- * [Classic](Overview-of-Writing-Styles#Classical)
+* [Overview of Layout Styles](Overview-of-Layout-Styles)
+ * [Modern](Overview-of-Layout-Styles#Modern)
+ * [Classic](Overview-of-Layout-Styles#Classical)
 * [Rules of Ethiopic Line Breaking](Rules-of-Ethiopic-Line-Breaking)
 * [Ethiopic Comma Usage](Ethiopic-Comma-Usage)
 * [Ethiopic Abbreviation Styles](Ethiopic-Abbreviation-Styles)
@@ -16,3 +16,4 @@ The language applicability of any assertion should always be stated and groundin
 * [Ordinal Notation](Ordinal-Notation)
 * [End of List Boundary](End-of-List-Boundary)
 * [List Item Markers](List-Item-Markers)
+* [Formatting with Ethiopic Wordspace (ሁለት፡ነጥብ)](Formatting with Ethiopic Wordspace)
