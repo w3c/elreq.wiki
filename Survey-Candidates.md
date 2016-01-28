@@ -95,15 +95,14 @@ Aster Nega
 https://www.linkedin.com/pub/gebreamlak-gashaw/ab/280/91b 
 
 
-Mankusa
+## Mankusa
 Mostly reprints classic works and adds illustrations.  Classic works are essentially photocopied.
 
 
 http://www.mankusa.com/ 
 
 
-National Printing Press, PLC
-
+## National Printing Press, PLC
 
 Samuel Amare
 PO Box 3282
@@ -111,10 +110,7 @@ Addis Ababa, Ethiopia
 251 11 1557597
 
 
-Aksum Printing Press
-
-
-
+## Aksum Printing Press
 
 2782780/81
 251-0112782780
@@ -122,10 +118,7 @@ Aksum Printing Press
 Dead: www.axumpp.com
 
 
-Brana Printing Enterprise
-
-
-
+## Brana Printing Enterprise
 
 branna.printing@yahoo.com 
 P.O.Box 22457
@@ -135,34 +128,33 @@ Tel:251 11 111 13 06
 
 
 
-Ethiopian Orthodox Publishers:
+# Ethiopian Orthodox Publishers:
 
-Person / Organization
-Known For
-Contact
-Notes
-Tinsae Zegubae Printing Press
-
-
-
+## Tinsae Zegubae Printing Press
 
 Phone: 251-11-156 27 89
 P.O. Box 1563
 Addis Ababa
-Banawi
 
-
-
+## Banawi
 
 Phone: 251 11 416 6134
 P.O. Box 2447
 Addis Ababa
 
-Indexes of Publishers:
+## Agyos
 
-“Ethiopian Private Media Forms Publishers Association”: http://www.ezega.com/news/NewsDetails.aspx?Page=news&NewsID=3313
-Publishing, Books & Reading in Sub-Saharan Africa: A Critical Bibliography Browse: http://www.hanszell.co.uk/cgi-bin/online/database/db.cgi?db=section3&uid=default&browse_records=1&subhead=Ethiopia&sb=0=&so=ascend
-http://businessguide.ezega.com/Default.aspx?action=Business&pid=764970&cid=783030
-http://www.crcstudio.org/eritrean/Pages/browselist.php?s=browse&by=publisher 
-http://www.yeakob.com/listings/category/printing/ 
-http://www.2merkato.com/directory/401/ 
+አዲስ አበባ፣ ለም ሆቴል አጠገብ፣ ማትያስ ሕንጻ 5ኛ ፎቅ፣ ቢሮ ቁጥር 404
+ስልክ ቁጥር፦ 011 663 9902 +251 930 098254 ኢሜይል፡ agyos@agyos.com ድረ ገጽ፡ www.agyos.com
+
+በተጨማሪም ከቦሌ ደብረ ሳሌም መድኃኔዓለም ካቴድራል ወይም በስልክ ቁጥር 0911 656031 በመደወል ማግኘት ትችላላችሁ፡፡
+
+
+## Indices of Publishers:
+
+* “Ethiopian Private Media Forms Publishers Association”: http://www.ezega.com/news/NewsDetails.aspx?Page=news&NewsID=3313
+* Publishing, Books & Reading in Sub-Saharan Africa: A Critical Bibliography Browse: http://www.hanszell.co.uk/cgi-bin/online/database/db.cgi?db=section3&uid=default&browse_records=1&subhead=Ethiopia&sb=0=&so=ascend
+* http://businessguide.ezega.com/Default.aspx?action=Business&pid=764970&cid=783030
+* http://www.crcstudio.org/eritrean/Pages/browselist.php?s=browse&by=publisher 
+* http://www.yeakob.com/listings/category/printing/ 
+* http://www.2merkato.com/directory/401/ 
