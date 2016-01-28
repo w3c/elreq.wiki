@@ -35,7 +35,7 @@ Yilma Mengistu
 yilmamengistu65@yahoo.com
 
 
-Ethiopian Writers Association
+## Ethiopian Writers Association
 Dereje Gebre
 dereje_gebre@yahoo.com
 
@@ -70,6 +70,7 @@ bpe@ethionet.et
 http://www.boleprinting.com/ 
 Central Printing Press, PLC
 
+## Central Printers
 
 centralprint@ethionet.et 
 info@centralpp.com 
@@ -147,7 +148,7 @@ Addis Ababa
 በተጨማሪም ከቦሌ ደብረ ሳሌም መድኃኔዓለም ካቴድራል ወይም በስልክ ቁጥር 0911 656031 በመደወል ማግኘት ትችላላችሁ፡፡
 
 
-## Indices of Publishers:
+# Indices of Publishers:
 
 * “Ethiopian Private Media Forms Publishers Association”: http://www.ezega.com/news/NewsDetails.aspx?Page=news&NewsID=3313
 * Publishing, Books & Reading in Sub-Saharan Africa: A Critical Bibliography Browse: http://www.hanszell.co.uk/cgi-bin/online/database/db.cgi?db=section3&uid=default&browse_records=1&subhead=Ethiopia&sb=0=&so=ascend
