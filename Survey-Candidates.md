@@ -68,14 +68,14 @@ http://megabooksplc.com/
 Manager Hailu Tadesse
 bpe@ethionet.et 
 http://www.boleprinting.com/ 
-Central Printing Press, PLC
 
-## Central Printers
+
+## Central Printing Press, PLC
 
 centralprint@ethionet.et 
 info@centralpp.com 
 http://centralpp.com/ 
-7/23/2015
+
 
 
 ## Artistic Printers
