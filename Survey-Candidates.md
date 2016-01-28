@@ -1,3 +1,4 @@
+# Regular Publishers
 
 ## Hdri Mediaaka Hdri Publishers
 “Eritrea’s sole publishing institution” according to: http://www.shaebia.org/index.php?option=com_content&view=article&id=106:hidri-publishers-works-on-the-development-of-the-eritrean-publishing-industry-mr-issac-yosief&catid=29:shaebia-interviews&Itemid=50
@@ -55,17 +56,18 @@ Email: andemta@gmail.com
 ## Eritrean Writers Association
 Email: ewa@asmarino.com
 http://assenna.com/an-open-invitation-to-form-eritrean-writers-association/ 
-Mega Publishing, LLC
 
-## Bole Printing Enterprise
+## Mega Publishing, LLC
 
 publishing@megabooksplc.com 
 http://megabooksplc.com/ 
 
+
+## Bole Printing Enterprise
+
 Manager Hailu Tadesse
 bpe@ethionet.et 
 http://www.boleprinting.com/ 
-7/19/2015
 Central Printing Press, PLC
 
 
@@ -73,31 +75,28 @@ centralprint@ethionet.et
 info@centralpp.com 
 http://centralpp.com/ 
 7/23/2015
-Artistic Printers
 
+
+## Artistic Printers
 
 artistic@ethionet.et 
 http://www.artistic.com.et/en/contact-info.html 
 
 
-##Shama
-
+## Shama
 
 shama@ethionet.et 
 http://shamaethiopia.com/ 
-7/23/2015
-Bounced
-Aster Nega
 
 
-
+## Aster Nega
 
 https://www.linkedin.com/pub/gebreamlak-gashaw/ab/280/91b 
 
 
 ## Mankusa
-Mostly reprints classic works and adds illustrations.  Classic works are essentially photocopied.
 
+Mostly reprints classic works and adds illustrations.  Classic works are essentially photocopied.
 
 http://www.mankusa.com/ 
 
@@ -124,8 +123,6 @@ branna.printing@yahoo.com
 P.O.Box 22457
 Addis Ababa
 Tel:251 11 111 13 06
-
-
 
 
 # Ethiopian Orthodox Publishers:
