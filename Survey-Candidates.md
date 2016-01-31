@@ -32,20 +32,15 @@ ICT Director at of Berhanena Selam Printing Enterprise
 
 
 ## Ethiopian Standards Agency
-Contact: Yilma Mengistu,
-yilmamengistu65[at]yahoo.com
+Contact: Yilma Mengistu, yilmamengistu65[at]yahoo.com
 
 
 ## Ethiopian Writers Association
-Contact: Dereje Gebre,
-dereje_gebre[at]yahoo.com
-
-
+Contact: Dereje Gebre, dereje_gebre[at]yahoo.com
 
 
 ## Ethiopian Authors Association
-Contact: Brook Abdu,
-abdu[at]bu.edu 
+Contact: Brook Abdu, abdu[at]bu.edu 
 
 
 ## Committee for Ethiopian Literacy
@@ -58,86 +53,67 @@ Website: http://assenna.com/an-open-invitation-to-form-eritrean-writers-associat
 
 
 ## Mega Publishing, LLC
-Email: publishing@megabooksplc.com  
+Email: publishing[at]megabooksplc.com  
 Website: http://megabooksplc.com/ 
 
 
 ## Bole Printing Enterprise
-
-Manager Hailu Tadesse
-bpe@ethionet.et 
-http://www.boleprinting.com/ 
+Contact: Manager Hailu Tadesse, bpe[at]ethionet.et  
+Website: http://www.boleprinting.com/ 
 
 
 ## Central Printing Press, PLC
-
-centralprint@ethionet.et 
-info@centralpp.com 
-http://centralpp.com/ 
+Email: centralprint@ethionet.et, info@centralpp.com  
+Website: http://centralpp.com/ 
 
 
 
 ## Artistic Printers
-
-artistic@ethionet.et 
-http://www.artistic.com.et/en/contact-info.html 
+Email: artistic[at]ethionet.et  
+Website: http://www.artistic.com.et/en/contact-info.html 
 
 
 ## Shama
-
-shama@ethionet.et 
-http://shamaethiopia.com/ 
+Email: shama[at]ethionet.et  
+Website: http://shamaethiopia.com/ 
 
 
 ## Aster Nega
-
-https://www.linkedin.com/pub/gebreamlak-gashaw/ab/280/91b 
+Website: https://www.linkedin.com/pub/gebreamlak-gashaw/ab/280/91b 
 
 
 ## Mankusa
-
-Mostly reprints classic works and adds illustrations.  Classic works are essentially photocopied.
-
-http://www.mankusa.com/ 
+Info: Mostly reprints classic works and adds illustrations.  Classic works are essentially photocopied.  
+Website: http://www.mankusa.com/ 
 
 
 ## National Printing Press, PLC
-
-Samuel Amare
-PO Box 3282
-Addis Ababa, Ethiopia
-251 11 1557597
+Contact: Samuel Amare  
+Phone: 251 11 1557597  
+Address: PO Box 3282, Addis Ababa, Ethiopia
 
 
 ## Aksum Printing Press
-
-2782780/81
-251-0112782780
-251-0112782781
-Dead: www.axumpp.com
+Phone: 251-0112782780, 251-0112782781  
+Website: http://www.axumpp.com (Dead)
 
 
 ## Brana Printing Enterprise
-
-Email: branna.printing@yahoo.com 
-Address: P.O.Box 22457,
-Addis Ababa  
-Phone:251 11 111 13 06
+Email: branna.printing@yahoo.com  
+Phone: 251 11 111 13 06   
+Address: P.O.Box 22457, Addis Ababa, Ethiopia
 
 
 # Ethiopian Orthodox Publishers:
 
 ## Tinsae Zegubae Printing Press
-
 Phone: 251-11-156 27 89  
-Address: P.O. Box 1563,
-Addis Ababa
+Address: P.O. Box 1563, Addis Ababa, Ethiopia
 
 ## Banawi
 
 Phone: 251 11 416 6134  
-Address: P.O. Box 2447,  
-Addis Ababa
+Address: P.O. Box 2447, Addis Ababa, Ethiopia
 
 ## Agyos
 
