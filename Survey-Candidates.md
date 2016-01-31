@@ -52,7 +52,7 @@ bspelib[at]ethionet.et
 
 
 ## Central Printing Press, PLC
-**Email:** centralprint@ethionet.et, info@centralpp.com  
+**Email:** centralprint[at]ethionet.et, info[at]centralpp.com  
 **Website:** http://centralpp.com/ 
 
 
@@ -87,7 +87,7 @@ bspelib[at]ethionet.et
 
 
 ## Brana Printing Enterprise
-**Email:** branna.printing@yahoo.com  
+**Email:** branna.printing[at]yahoo.com  
 **Phone:** 251 11 111 13 06   
 **Address:** P.O.Box 22457, Addis Ababa, Ethiopia
 
