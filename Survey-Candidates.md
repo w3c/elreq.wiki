@@ -108,7 +108,7 @@ bspelib[at]ethionet.et
 **Phone:** 011 663 9902 +251 930 098254  
 **Email:** agyos[at]agyos.com  
 **Website:** http://www.agyos.com/  
-**Other: **በተጨማሪም ከቦሌ ደብረ ሳሌም መድኃኔዓለም ካቴድራል ወይም በስልክ ቁጥር 0911 656031 በመደወል ማግኘት ትችላላችሁ፡፡
+**Other:** በተጨማሪም ከቦሌ ደብረ ሳሌም መድኃኔዓለም ካቴድራል ወይም በስልክ ቁጥር 0911 656031 በመደወል ማግኘት ትችላላችሁ፡፡
 
 
 # Indices of Publishers:
