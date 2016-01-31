@@ -3,7 +3,7 @@
 ## Hdri Mediaaka Hdri Publishers
 Info: “Eritrea’s sole publishing institution” according to this [link](http://www.shaebia.org/index.php?option=com_content&view=article&id=106:hidri-publishers-works-on-the-development-of-the-eritrean-publishing-industry-mr-issac-yosief&catid=29:shaebia-interviews&Itemid=50).  
 Website: [http://www.hdrimedia.com/](http://www.hdrimedia.com/)  
-Email: hdrimedia@gmail.com, hdrimedia@hdrimedia.com 
+Email: hdrimedia[at]gmail.com, hdrimedia[at]hdrimedia.com 
 
 
 
@@ -22,46 +22,44 @@ Muluwork G. Hiwot
 General Manager of Berhanena Selam Printing Enterprise
 
 
-bspe@ethbspe.com
-bspeinfo@ethbspe.com
-bspe.eth@gmail.com
-bspelib@ethionet.et
+bspe[at]ethbspe.com
+bspeinfo[at]ethbspe.com
+bspe.eth[at]gmail.com
+bspelib[at]ethionet.et
 
 Million Teshome
 ICT Director at of Berhanena Selam Printing Enterprise
 
 
 ## Ethiopian Standards Agency
-Yilma Mengistu
-yilmamengistu65@yahoo.com
+Contact: Yilma Mengistu,
+yilmamengistu65[at]yahoo.com
 
 
 ## Ethiopian Writers Association
-Dereje Gebre
-dereje_gebre@yahoo.com
+Contact: Dereje Gebre,
+dereje_gebre[at]yahoo.com
 
 
 
 
 ## Ethiopian Authors Association
-Brook Abdu
-abdu@bu.edu 
+Contact: Brook Abdu,
+abdu[at]bu.edu 
 
 
 ## Committee for Ethiopian Literacy
-Email: andemta@gmail.com 
-
-
+Contact: andemta[at]gmail.com 
 
 
 ## Eritrean Writers Association
-Email: ewa@asmarino.com
-http://assenna.com/an-open-invitation-to-form-eritrean-writers-association/ 
+Email: ewa[at]asmarino.com  
+Website: http://assenna.com/an-open-invitation-to-form-eritrean-writers-association/ 
+
 
 ## Mega Publishing, LLC
-
-publishing@megabooksplc.com 
-http://megabooksplc.com/ 
+Email: publishing@megabooksplc.com  
+Website: http://megabooksplc.com/ 
 
 
 ## Bole Printing Enterprise
@@ -121,24 +119,24 @@ Dead: www.axumpp.com
 
 ## Brana Printing Enterprise
 
-branna.printing@yahoo.com 
-P.O.Box 22457
-Addis Ababa
-Tel:251 11 111 13 06
+Email: branna.printing@yahoo.com 
+Address: P.O.Box 22457,
+Addis Ababa  
+Phone:251 11 111 13 06
 
 
 # Ethiopian Orthodox Publishers:
 
 ## Tinsae Zegubae Printing Press
 
-Phone: 251-11-156 27 89
-P.O. Box 1563
+Phone: 251-11-156 27 89  
+Address: P.O. Box 1563,
 Addis Ababa
 
 ## Banawi
 
-Phone: 251 11 416 6134
-P.O. Box 2447
+Phone: 251 11 416 6134  
+Address: P.O. Box 2447,  
 Addis Ababa
 
 ## Agyos
