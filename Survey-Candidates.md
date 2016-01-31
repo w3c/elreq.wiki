@@ -12,6 +12,7 @@ Contacts:
 * CEO Teka Abadi Gebrewahid, also president of the Ethiopian Printers & Publishers Association (as of December 2013)
 * Muluwork G. Hiwot, General Manager of Berhanena Selam Printing Enterprise
 * Million Teshome, ICT Director at of Berhanena Selam Printing Enterprise  
+
 Email: bspe[at]ethbspe.com,
 bspeinfo[at]ethbspe.com,
 bspe.eth[at]gmail.com,
