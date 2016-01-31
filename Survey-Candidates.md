@@ -1,6 +1,6 @@
 # Regular Publishers
 
-## Hdri Mediaaka Hdri Publishers
+## Hdri Media aka Hdri Publishers
 **Info:** “Eritrea’s sole publishing institution” according to this [link](http://www.shaebia.org/index.php?option=com_content&view=article&id=106:hidri-publishers-works-on-the-development-of-the-eritrean-publishing-industry-mr-issac-yosief&catid=29:shaebia-interviews&Itemid=50).  
 **Website:** [http://www.hdrimedia.com/](http://www.hdrimedia.com/)  
 **Email:** hdrimedia[at]gmail.com, hdrimedia[at]hdrimedia.com 
