@@ -8,27 +8,15 @@ Email: hdrimedia[at]gmail.com, hdrimedia[at]hdrimedia.com
 
 
 ## Berhanena Selam Printing Enterprise
-CEO Teka Abadi Gebrewahid
-
-also president of the Ethiopian Printers & Publishers Association (as of December 2013)
-contact via linkedin “in mail”
-Check linkedin for other staff of Berhanena Selam Printing Enterprise
-
-See also http://www.bspe.com.et/ ,
-http://ethbspe.com/ 
-
-
-Muluwork G. Hiwot
-General Manager of Berhanena Selam Printing Enterprise
-
-
-bspe[at]ethbspe.com
-bspeinfo[at]ethbspe.com
-bspe.eth[at]gmail.com
-bspelib[at]ethionet.et
-
-Million Teshome
-ICT Director at of Berhanena Selam Printing Enterprise
+Contacts:
+* CEO Teka Abadi Gebrewahid, also president of the Ethiopian Printers & Publishers Association (as of December 2013)
+* Muluwork G. Hiwot, General Manager of Berhanena Selam Printing Enterprise
+* Million Teshome, ICT Director at of Berhanena Selam Printing Enterprise  
+Email: bspe[at]ethbspe.com,
+bspeinfo[at]ethbspe.com,
+bspe.eth[at]gmail.com,
+bspelib[at]ethionet.et  
+Website: http://www.bspe.com.et/ , http://ethbspe.com/ 
 
 
 ## Ethiopian Standards Agency
@@ -65,7 +53,6 @@ Website: http://www.boleprinting.com/
 ## Central Printing Press, PLC
 Email: centralprint@ethionet.et, info@centralpp.com  
 Website: http://centralpp.com/ 
-
 
 
 ## Artistic Printers
@@ -117,10 +104,11 @@ Address: P.O. Box 2447, Addis Ababa, Ethiopia
 
 ## Agyos
 
-አዲስ አበባ፣ ለም ሆቴል አጠገብ፣ ማትያስ ሕንጻ 5ኛ ፎቅ፣ ቢሮ ቁጥር 404
-ስልክ ቁጥር፦ 011 663 9902 +251 930 098254 ኢሜይል፡ agyos@agyos.com ድረ ገጽ፡ www.agyos.com
-
-በተጨማሪም ከቦሌ ደብረ ሳሌም መድኃኔዓለም ካቴድራል ወይም በስልክ ቁጥር 0911 656031 በመደወል ማግኘት ትችላላችሁ፡፡
+Location: አዲስ አበባ፣ ለም ሆቴል አጠገብ፣ ማትያስ ሕንጻ 5ኛ ፎቅ፣ ቢሮ ቁጥር 404.  
+Phone: 011 663 9902 +251 930 098254  
+Email: agyos[at]agyos.com  
+Website: http://www.agyos.com/  
+Other: በተጨማሪም ከቦሌ ደብረ ሳሌም መድኃኔዓለም ካቴድራል ወይም በስልክ ቁጥር 0911 656031 በመደወል ማግኘት ትችላላችሁ፡፡
 
 
 # Indices of Publishers:
