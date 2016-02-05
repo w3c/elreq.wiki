@@ -110,6 +110,13 @@ bspelib[at]ethionet.et
 **Website:** http://www.agyos.com/  
 **Other:** በተጨማሪም ከቦሌ ደብረ ሳሌም መድኃኔዓለም ካቴድራል ወይም በስልክ ቁጥር 0911 656031 በመደወል ማግኘት ትችላላችሁ፡፡
 
+# Other
+
+## Catholic Eparchy of Keren
+**Contact:** Dr. Amine Kidane  
+**Email:** akidane[at]cscc.edu  
+**Website:** http://www.eparchyofkeren.com/  
+
 
 # Indices of Publishers:
 
