@@ -114,7 +114,7 @@ bspelib[at]ethionet.et
 
 ## Catholic Eparchy of Keren
 **Contact:** Dr. Amine Kidane  
-**Email:** akidane[at]cscc.edu  
+**Email:** aminekidane[at]gmail.com
 **Website:** http://www.eparchyofkeren.com/  
 
 
